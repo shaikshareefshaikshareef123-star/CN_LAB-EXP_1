@@ -1,0 +1,178 @@
+Microsoft Windows [Version 10.0.26300.10248]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\shaik>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::2826:1e99:a7dc:e70c%6
+   IPv4 Address. . . . . . . . . . . : 10.12.7.137
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 10.12.0.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\shaik>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : ShaikShareef
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek Gaming GbE Family Controller
+   Physical Address. . . . . . . . . : 24-FB-E3-3D-C2-DE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #2
+   Physical Address. . . . . . . . . : AE-E2-91-CA-AD-96
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #5
+   Physical Address. . . . . . . . . : AA-E2-91-CA-AD-96
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : A8-E2-91-CA-AD-96
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::2826:1e99:a7dc:e70c%6(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.12.7.137(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : 20 December 2026 18:17:41
+   Lease Expires . . . . . . . . . . : 21 December 2026 03:31:29
+   Default Gateway . . . . . . . . . : 10.12.0.1
+   DHCP Server . . . . . . . . . . . : 10.12.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 111731345
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-69-35-BB-24-FB-E3-3D-C2-DE
+   DNS Servers . . . . . . . . . . . : 119.235.48.3
+                                       119.235.48.2
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : A8-E2-91-CA-AD-97
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\shaik>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\shaik> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\shaik>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=16ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=29ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=16ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=16ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 16ms, Maximum = 29ms, Average = 19ms
+
+C:\Users\shaik>nslookup google.com
+Server:  ns2.dvpl.in
+Address:  119.235.48.3
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1015::71
+          2404:6800:4000:1015::64
+          2404:6800:4000:1015::65
+          2404:6800:4000:1015::8b
+          142.251.126.138
+          142.251.126.113
+          142.251.126.102
+          142.251.126.100
+          142.251.126.139
+          142.251.126.101
+
+
+C:\Users\shaik>tracert google.com
+
+Tracing route to google.com [142.251.126.138]
+over a maximum of 30 hops:
+
+  1     1 ms     1 ms     6 ms  10.12.0.1
+  2     8 ms     2 ms     2 ms  53.235.119.static-hyd.dvpl [119.235.53.129]
+  3     2 ms     5 ms     3 ms  static-1.151.194.14-tataidc.co.in [14.194.151.1]
+  4     *        *        5 ms  10.129.33.70
+  5    16 ms    17 ms    16 ms  10.129.226.222
+  6     *        *       17 ms  10.129.21.42
+  7    25 ms    19 ms    20 ms  72.14.210.20
+  8    25 ms    17 ms    17 ms  cn-in-f138.1e100.net [142.251.126.138]
+
+Trace complete.
+
+C:\Users\shaik>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+A8-E2-91-CA-AD-96   \Device\Tcpip_{1F4AE6F3-AE1D-4A9A-B296-3295F11F2FE2}
+24-FB-E3-3D-C2-DE   Media disconnected
+A8-E2-91-CA-AD-97   Media disconnected
+
+C:\Users\shaik>
